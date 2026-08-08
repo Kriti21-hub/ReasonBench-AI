@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "category": "Logic",
+    "difficulty": "Easy",
+    "topic": "Deduction",
+    "question": "You are given a realistic logic scenario focused on 'Deduction'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Deduction, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Deduction",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 2,
+    "category": "Logic",
+    "difficulty": "Easy",
+    "topic": "Induction",
+    "question": "You are given a realistic logic scenario focused on 'Induction'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Induction, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Induction",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 3,
+    "category": "Logic",
+    "difficulty": "Easy",
+    "topic": "Syllogisms",
+    "question": "You are given a realistic logic scenario focused on 'Syllogisms'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Syllogisms, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Syllogisms",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 4,
+    "category": "Logic",
+    "difficulty": "Easy",
+    "topic": "Truth Tables",
+    "question": "You are given a realistic logic scenario focused on 'Truth Tables'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Truth Tables, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Truth Tables",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 5,
+    "category": "Logic",
+    "difficulty": "Easy",
+    "topic": "Sequences",
+    "question": "You are given a realistic logic scenario focused on 'Sequences'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Sequences, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Sequences",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 6,
+    "category": "Logic",
+    "difficulty": "Easy",
+    "topic": "Analogies",
+    "question": "You are given a realistic logic scenario focused on 'Analogies'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Analogies, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Analogies",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 7,
+    "category": "Logic",
+    "difficulty": "Medium",
+    "topic": "Critical Thinking",
+    "question": "You are given a realistic logic scenario focused on 'Critical Thinking'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Critical Thinking, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Critical Thinking",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 8,
+    "category": "Logic",
+    "difficulty": "Medium",
+    "topic": "Puzzles",
+    "question": "You are given a realistic logic scenario focused on 'Puzzles'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Puzzles, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Puzzles",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 9,
+    "category": "Logic",
+    "difficulty": "Medium",
+    "topic": "Inference",
+    "question": "You are given a realistic logic scenario focused on 'Inference'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Inference, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Inference",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 10,
+    "category": "Logic",
+    "difficulty": "Medium",
+    "topic": "Contradictions",
+    "question": "You are given a realistic logic scenario focused on 'Contradictions'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Contradictions, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Contradictions",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 11,
+    "category": "Logic",
+    "difficulty": "Medium",
+    "topic": "Sets",
+    "question": "You are given a realistic logic scenario focused on 'Sets'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Sets, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Sets",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 12,
+    "category": "Logic",
+    "difficulty": "Medium",
+    "topic": "Probability Logic",
+    "question": "You are given a realistic logic scenario focused on 'Probability Logic'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Probability Logic, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Probability Logic",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 13,
+    "category": "Logic",
+    "difficulty": "Hard",
+    "topic": "Decision Making",
+    "question": "You are given a realistic logic scenario focused on 'Decision Making'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Decision Making, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Decision Making",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 14,
+    "category": "Logic",
+    "difficulty": "Hard",
+    "topic": "Pattern Recognition",
+    "question": "You are given a realistic logic scenario focused on 'Pattern Recognition'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Pattern Recognition, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Pattern Recognition",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 15,
+    "category": "Logic",
+    "difficulty": "Hard",
+    "topic": "Assertions",
+    "question": "You are given a realistic logic scenario focused on 'Assertions'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Assertions, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Assertions",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 16,
+    "category": "Logic",
+    "difficulty": "Hard",
+    "topic": "Arguments",
+    "question": "You are given a realistic logic scenario focused on 'Arguments'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Arguments, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Arguments",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 17,
+    "category": "Logic",
+    "difficulty": "Hard",
+    "topic": "Assumptions",
+    "question": "You are given a realistic logic scenario focused on 'Assumptions'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Assumptions, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Assumptions",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 18,
+    "category": "Logic",
+    "difficulty": "Hard",
+    "topic": "Cause Effect",
+    "question": "You are given a realistic logic scenario focused on 'Cause Effect'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Cause Effect, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Cause Effect",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 19,
+    "category": "Logic",
+    "difficulty": "Expert",
+    "topic": "Ranking",
+    "question": "You are given a realistic logic scenario focused on 'Ranking'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Ranking, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Ranking",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 20,
+    "category": "Logic",
+    "difficulty": "Expert",
+    "topic": "Coding-Decoding",
+    "question": "You are given a realistic logic scenario focused on 'Coding-Decoding'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Coding-Decoding, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Coding-Decoding",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 21,
+    "category": "Logic",
+    "difficulty": "Expert",
+    "topic": "Blood Relations",
+    "question": "You are given a realistic logic scenario focused on 'Blood Relations'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Blood Relations, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Blood Relations",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 22,
+    "category": "Logic",
+    "difficulty": "Expert",
+    "topic": "Directions",
+    "question": "You are given a realistic logic scenario focused on 'Directions'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Directions, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Directions",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 23,
+    "category": "Logic",
+    "difficulty": "Expert",
+    "topic": "Calendar",
+    "question": "You are given a realistic logic scenario focused on 'Calendar'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Calendar, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Calendar",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 24,
+    "category": "Logic",
+    "difficulty": "Expert",
+    "topic": "Clock",
+    "question": "You are given a realistic logic scenario focused on 'Clock'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Clock, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Clock",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 25,
+    "category": "Logic",
+    "difficulty": "Expert",
+    "topic": "Mixed Logic",
+    "question": "You are given a realistic logic scenario focused on 'Mixed Logic'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Mixed Logic, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Mixed Logic",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  }
+]

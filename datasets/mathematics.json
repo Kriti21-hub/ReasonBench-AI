@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "category": "Mathematics",
+    "difficulty": "Easy",
+    "topic": "Algebra",
+    "question": "You are given a realistic mathematics scenario focused on 'Algebra'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Algebra, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Algebra",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 2,
+    "category": "Mathematics",
+    "difficulty": "Easy",
+    "topic": "Geometry",
+    "question": "You are given a realistic mathematics scenario focused on 'Geometry'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Geometry, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Geometry",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 3,
+    "category": "Mathematics",
+    "difficulty": "Easy",
+    "topic": "Trigonometry",
+    "question": "You are given a realistic mathematics scenario focused on 'Trigonometry'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Trigonometry, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Trigonometry",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 4,
+    "category": "Mathematics",
+    "difficulty": "Easy",
+    "topic": "Calculus",
+    "question": "You are given a realistic mathematics scenario focused on 'Calculus'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Calculus, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Calculus",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 5,
+    "category": "Mathematics",
+    "difficulty": "Easy",
+    "topic": "Probability",
+    "question": "You are given a realistic mathematics scenario focused on 'Probability'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Probability, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Probability",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 6,
+    "category": "Mathematics",
+    "difficulty": "Easy",
+    "topic": "Statistics",
+    "question": "You are given a realistic mathematics scenario focused on 'Statistics'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Statistics, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Statistics",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 7,
+    "category": "Mathematics",
+    "difficulty": "Medium",
+    "topic": "Linear Algebra",
+    "question": "You are given a realistic mathematics scenario focused on 'Linear Algebra'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Linear Algebra, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Linear Algebra",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 8,
+    "category": "Mathematics",
+    "difficulty": "Medium",
+    "topic": "Matrices",
+    "question": "You are given a realistic mathematics scenario focused on 'Matrices'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Matrices, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Matrices",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 9,
+    "category": "Mathematics",
+    "difficulty": "Medium",
+    "topic": "Vectors",
+    "question": "You are given a realistic mathematics scenario focused on 'Vectors'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Vectors, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Vectors",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 10,
+    "category": "Mathematics",
+    "difficulty": "Medium",
+    "topic": "Optimization",
+    "question": "You are given a realistic mathematics scenario focused on 'Optimization'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Optimization, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Optimization",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 11,
+    "category": "Mathematics",
+    "difficulty": "Medium",
+    "topic": "Number Theory",
+    "question": "You are given a realistic mathematics scenario focused on 'Number Theory'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Number Theory, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Number Theory",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 12,
+    "category": "Mathematics",
+    "difficulty": "Medium",
+    "topic": "Functions",
+    "question": "You are given a realistic mathematics scenario focused on 'Functions'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Functions, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Functions",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 13,
+    "category": "Mathematics",
+    "difficulty": "Hard",
+    "topic": "Limits",
+    "question": "You are given a realistic mathematics scenario focused on 'Limits'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Limits, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Limits",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 14,
+    "category": "Mathematics",
+    "difficulty": "Hard",
+    "topic": "Derivatives",
+    "question": "You are given a realistic mathematics scenario focused on 'Derivatives'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Derivatives, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Derivatives",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 15,
+    "category": "Mathematics",
+    "difficulty": "Hard",
+    "topic": "Integrals",
+    "question": "You are given a realistic mathematics scenario focused on 'Integrals'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Integrals, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Integrals",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 16,
+    "category": "Mathematics",
+    "difficulty": "Hard",
+    "topic": "Differential Equations",
+    "question": "You are given a realistic mathematics scenario focused on 'Differential Equations'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Differential Equations, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Differential Equations",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 17,
+    "category": "Mathematics",
+    "difficulty": "Hard",
+    "topic": "Combinatorics",
+    "question": "You are given a realistic mathematics scenario focused on 'Combinatorics'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Combinatorics, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Combinatorics",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 18,
+    "category": "Mathematics",
+    "difficulty": "Hard",
+    "topic": "Permutations",
+    "question": "You are given a realistic mathematics scenario focused on 'Permutations'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Permutations, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Permutations",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 19,
+    "category": "Mathematics",
+    "difficulty": "Expert",
+    "topic": "Series",
+    "question": "You are given a realistic mathematics scenario focused on 'Series'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Series, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Series",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 20,
+    "category": "Mathematics",
+    "difficulty": "Expert",
+    "topic": "Complex Numbers",
+    "question": "You are given a realistic mathematics scenario focused on 'Complex Numbers'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Complex Numbers, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Complex Numbers",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 21,
+    "category": "Mathematics",
+    "difficulty": "Expert",
+    "topic": "Graphs",
+    "question": "You are given a realistic mathematics scenario focused on 'Graphs'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Graphs, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Graphs",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 22,
+    "category": "Mathematics",
+    "difficulty": "Expert",
+    "topic": "Coordinate Geometry",
+    "question": "You are given a realistic mathematics scenario focused on 'Coordinate Geometry'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Coordinate Geometry, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Coordinate Geometry",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 23,
+    "category": "Mathematics",
+    "difficulty": "Expert",
+    "topic": "Arithmetic",
+    "question": "You are given a realistic mathematics scenario focused on 'Arithmetic'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Arithmetic, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Arithmetic",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 24,
+    "category": "Mathematics",
+    "difficulty": "Expert",
+    "topic": "Inequalities",
+    "question": "You are given a realistic mathematics scenario focused on 'Inequalities'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Inequalities, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Inequalities",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 25,
+    "category": "Mathematics",
+    "difficulty": "Expert",
+    "topic": "Modeling",
+    "question": "You are given a realistic mathematics scenario focused on 'Modeling'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Modeling, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Modeling",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  }
+]

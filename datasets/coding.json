@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "category": "Coding",
+    "difficulty": "Easy",
+    "topic": "Python Basics",
+    "question": "You are given a realistic coding scenario focused on 'Python Basics'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Python Basics, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Python Basics",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 2,
+    "category": "Coding",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "question": "You are given a realistic coding scenario focused on 'Arrays'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Arrays, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Arrays",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 3,
+    "category": "Coding",
+    "difficulty": "Easy",
+    "topic": "Hash Maps",
+    "question": "You are given a realistic coding scenario focused on 'Hash Maps'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Hash Maps, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Hash Maps",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 4,
+    "category": "Coding",
+    "difficulty": "Easy",
+    "topic": "Debugging",
+    "question": "You are given a realistic coding scenario focused on 'Debugging'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Debugging, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Debugging",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 5,
+    "category": "Coding",
+    "difficulty": "Easy",
+    "topic": "Functions",
+    "question": "You are given a realistic coding scenario focused on 'Functions'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Functions, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Functions",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 6,
+    "category": "Coding",
+    "difficulty": "Easy",
+    "topic": "Recursion",
+    "question": "You are given a realistic coding scenario focused on 'Recursion'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Recursion, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Recursion",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 7,
+    "category": "Coding",
+    "difficulty": "Medium",
+    "topic": "OOP",
+    "question": "You are given a realistic coding scenario focused on 'OOP'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain OOP, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "OOP",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 8,
+    "category": "Coding",
+    "difficulty": "Medium",
+    "topic": "Searching",
+    "question": "You are given a realistic coding scenario focused on 'Searching'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Searching, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Searching",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 9,
+    "category": "Coding",
+    "difficulty": "Medium",
+    "topic": "Sorting",
+    "question": "You are given a realistic coding scenario focused on 'Sorting'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Sorting, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Sorting",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 10,
+    "category": "Coding",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "question": "You are given a realistic coding scenario focused on 'Dynamic Programming'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Dynamic Programming, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Dynamic Programming",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 11,
+    "category": "Coding",
+    "difficulty": "Medium",
+    "topic": "Graphs",
+    "question": "You are given a realistic coding scenario focused on 'Graphs'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Graphs, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Graphs",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 12,
+    "category": "Coding",
+    "difficulty": "Medium",
+    "topic": "Greedy",
+    "question": "You are given a realistic coding scenario focused on 'Greedy'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Greedy, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Greedy",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 13,
+    "category": "Coding",
+    "difficulty": "Hard",
+    "topic": "Complexity",
+    "question": "You are given a realistic coding scenario focused on 'Complexity'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Complexity, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Complexity",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 14,
+    "category": "Coding",
+    "difficulty": "Hard",
+    "topic": "System Design",
+    "question": "You are given a realistic coding scenario focused on 'System Design'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain System Design, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "System Design",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 15,
+    "category": "Coding",
+    "difficulty": "Hard",
+    "topic": "Concurrency",
+    "question": "You are given a realistic coding scenario focused on 'Concurrency'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Concurrency, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Concurrency",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 16,
+    "category": "Coding",
+    "difficulty": "Hard",
+    "topic": "APIs",
+    "question": "You are given a realistic coding scenario focused on 'APIs'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain APIs, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "APIs",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 17,
+    "category": "Coding",
+    "difficulty": "Hard",
+    "topic": "Databases",
+    "question": "You are given a realistic coding scenario focused on 'Databases'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Databases, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Databases",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 18,
+    "category": "Coding",
+    "difficulty": "Hard",
+    "topic": "Testing",
+    "question": "You are given a realistic coding scenario focused on 'Testing'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Testing, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Testing",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 19,
+    "category": "Coding",
+    "difficulty": "Expert",
+    "topic": "Security",
+    "question": "You are given a realistic coding scenario focused on 'Security'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Security, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Security",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 20,
+    "category": "Coding",
+    "difficulty": "Expert",
+    "topic": "Code Review",
+    "question": "You are given a realistic coding scenario focused on 'Code Review'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Code Review, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Code Review",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 21,
+    "category": "Coding",
+    "difficulty": "Expert",
+    "topic": "Optimization",
+    "question": "You are given a realistic coding scenario focused on 'Optimization'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Optimization, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Optimization",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 22,
+    "category": "Coding",
+    "difficulty": "Expert",
+    "topic": "Data Structures",
+    "question": "You are given a realistic coding scenario focused on 'Data Structures'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Data Structures, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Data Structures",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 23,
+    "category": "Coding",
+    "difficulty": "Expert",
+    "topic": "Trees",
+    "question": "You are given a realistic coding scenario focused on 'Trees'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Trees, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Trees",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 24,
+    "category": "Coding",
+    "difficulty": "Expert",
+    "topic": "Backtracking",
+    "question": "You are given a realistic coding scenario focused on 'Backtracking'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Backtracking, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Backtracking",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 25,
+    "category": "Coding",
+    "difficulty": "Expert",
+    "topic": "Architecture",
+    "question": "You are given a realistic coding scenario focused on 'Architecture'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Architecture, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Architecture",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  }
+]

@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "category": "Robotics",
+    "difficulty": "Easy",
+    "topic": "Obstacle Avoidance",
+    "question": "You are given a realistic robotics scenario focused on 'Obstacle Avoidance'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Obstacle Avoidance, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Obstacle Avoidance",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 2,
+    "category": "Robotics",
+    "difficulty": "Easy",
+    "topic": "Path Planning",
+    "question": "You are given a realistic robotics scenario focused on 'Path Planning'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Path Planning, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Path Planning",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 3,
+    "category": "Robotics",
+    "difficulty": "Easy",
+    "topic": "SLAM",
+    "question": "You are given a realistic robotics scenario focused on 'SLAM'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain SLAM, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "SLAM",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 4,
+    "category": "Robotics",
+    "difficulty": "Easy",
+    "topic": "Localization",
+    "question": "You are given a realistic robotics scenario focused on 'Localization'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Localization, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Localization",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 5,
+    "category": "Robotics",
+    "difficulty": "Easy",
+    "topic": "Sensor Fusion",
+    "question": "You are given a realistic robotics scenario focused on 'Sensor Fusion'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Sensor Fusion, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Sensor Fusion",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 6,
+    "category": "Robotics",
+    "difficulty": "Easy",
+    "topic": "Motion Planning",
+    "question": "You are given a realistic robotics scenario focused on 'Motion Planning'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Motion Planning, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Motion Planning",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 7,
+    "category": "Robotics",
+    "difficulty": "Medium",
+    "topic": "Battery Management",
+    "question": "You are given a realistic robotics scenario focused on 'Battery Management'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Battery Management, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Battery Management",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 8,
+    "category": "Robotics",
+    "difficulty": "Medium",
+    "topic": "Human Robot Interaction",
+    "question": "You are given a realistic robotics scenario focused on 'Human Robot Interaction'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Human Robot Interaction, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Human Robot Interaction",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 9,
+    "category": "Robotics",
+    "difficulty": "Medium",
+    "topic": "Computer Vision",
+    "question": "You are given a realistic robotics scenario focused on 'Computer Vision'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Computer Vision, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Computer Vision",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 10,
+    "category": "Robotics",
+    "difficulty": "Medium",
+    "topic": "Navigation",
+    "question": "You are given a realistic robotics scenario focused on 'Navigation'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Navigation, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Navigation",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 11,
+    "category": "Robotics",
+    "difficulty": "Medium",
+    "topic": "PID Control",
+    "question": "You are given a realistic robotics scenario focused on 'PID Control'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain PID Control, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "PID Control",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 12,
+    "category": "Robotics",
+    "difficulty": "Medium",
+    "topic": "Kinematics",
+    "question": "You are given a realistic robotics scenario focused on 'Kinematics'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Kinematics, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Kinematics",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 13,
+    "category": "Robotics",
+    "difficulty": "Hard",
+    "topic": "Dynamics",
+    "question": "You are given a realistic robotics scenario focused on 'Dynamics'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Dynamics, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Dynamics",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 14,
+    "category": "Robotics",
+    "difficulty": "Hard",
+    "topic": "ROS",
+    "question": "You are given a realistic robotics scenario focused on 'ROS'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain ROS, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "ROS",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 15,
+    "category": "Robotics",
+    "difficulty": "Hard",
+    "topic": "Multi Robot",
+    "question": "You are given a realistic robotics scenario focused on 'Multi Robot'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Multi Robot, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Multi Robot",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 16,
+    "category": "Robotics",
+    "difficulty": "Hard",
+    "topic": "Fault Recovery",
+    "question": "You are given a realistic robotics scenario focused on 'Fault Recovery'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Fault Recovery, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Fault Recovery",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 17,
+    "category": "Robotics",
+    "difficulty": "Hard",
+    "topic": "Mapping",
+    "question": "You are given a realistic robotics scenario focused on 'Mapping'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Mapping, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Mapping",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 18,
+    "category": "Robotics",
+    "difficulty": "Hard",
+    "topic": "Planning",
+    "question": "You are given a realistic robotics scenario focused on 'Planning'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Planning, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Planning",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 19,
+    "category": "Robotics",
+    "difficulty": "Expert",
+    "topic": "Manipulation",
+    "question": "You are given a realistic robotics scenario focused on 'Manipulation'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Manipulation, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Manipulation",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 20,
+    "category": "Robotics",
+    "difficulty": "Expert",
+    "topic": "Autonomous Driving",
+    "question": "You are given a realistic robotics scenario focused on 'Autonomous Driving'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Autonomous Driving, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Autonomous Driving",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 21,
+    "category": "Robotics",
+    "difficulty": "Expert",
+    "topic": "Safety",
+    "question": "You are given a realistic robotics scenario focused on 'Safety'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Safety, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Safety",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 22,
+    "category": "Robotics",
+    "difficulty": "Expert",
+    "topic": "Scheduling",
+    "question": "You are given a realistic robotics scenario focused on 'Scheduling'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Scheduling, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Scheduling",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 23,
+    "category": "Robotics",
+    "difficulty": "Expert",
+    "topic": "Perception",
+    "question": "You are given a realistic robotics scenario focused on 'Perception'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Perception, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Perception",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 24,
+    "category": "Robotics",
+    "difficulty": "Expert",
+    "topic": "Control",
+    "question": "You are given a realistic robotics scenario focused on 'Control'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Control, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Control",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 25,
+    "category": "Robotics",
+    "difficulty": "Expert",
+    "topic": "Swarm Robotics",
+    "question": "You are given a realistic robotics scenario focused on 'Swarm Robotics'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Swarm Robotics, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Swarm Robotics",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  }
+]

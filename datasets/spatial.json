@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "category": "Spatial",
+    "difficulty": "Easy",
+    "topic": "Mental Rotation",
+    "question": "You are given a realistic spatial scenario focused on 'Mental Rotation'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Mental Rotation, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Mental Rotation",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 2,
+    "category": "Spatial",
+    "difficulty": "Easy",
+    "topic": "3D Objects",
+    "question": "You are given a realistic spatial scenario focused on '3D Objects'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain 3D Objects, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "3D Objects",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 3,
+    "category": "Spatial",
+    "difficulty": "Easy",
+    "topic": "Mirror Images",
+    "question": "You are given a realistic spatial scenario focused on 'Mirror Images'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Mirror Images, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Mirror Images",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 4,
+    "category": "Spatial",
+    "difficulty": "Easy",
+    "topic": "Paper Folding",
+    "question": "You are given a realistic spatial scenario focused on 'Paper Folding'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Paper Folding, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Paper Folding",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 5,
+    "category": "Spatial",
+    "difficulty": "Easy",
+    "topic": "Cube Counting",
+    "question": "You are given a realistic spatial scenario focused on 'Cube Counting'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Cube Counting, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Cube Counting",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 6,
+    "category": "Spatial",
+    "difficulty": "Easy",
+    "topic": "Perspective",
+    "question": "You are given a realistic spatial scenario focused on 'Perspective'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Perspective, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Perspective",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 7,
+    "category": "Spatial",
+    "difficulty": "Medium",
+    "topic": "Maps",
+    "question": "You are given a realistic spatial scenario focused on 'Maps'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Maps, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Maps",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 8,
+    "category": "Spatial",
+    "difficulty": "Medium",
+    "topic": "Directions",
+    "question": "You are given a realistic spatial scenario focused on 'Directions'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Directions, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Directions",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 9,
+    "category": "Spatial",
+    "difficulty": "Medium",
+    "topic": "Shape Matching",
+    "question": "You are given a realistic spatial scenario focused on 'Shape Matching'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Shape Matching, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Shape Matching",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 10,
+    "category": "Spatial",
+    "difficulty": "Medium",
+    "topic": "Cross Sections",
+    "question": "You are given a realistic spatial scenario focused on 'Cross Sections'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Cross Sections, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Cross Sections",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 11,
+    "category": "Spatial",
+    "difficulty": "Medium",
+    "topic": "Pattern Completion",
+    "question": "You are given a realistic spatial scenario focused on 'Pattern Completion'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Pattern Completion, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Pattern Completion",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 12,
+    "category": "Spatial",
+    "difficulty": "Medium",
+    "topic": "Visualization",
+    "question": "You are given a realistic spatial scenario focused on 'Visualization'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Visualization, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Visualization",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 13,
+    "category": "Spatial",
+    "difficulty": "Hard",
+    "topic": "Block Assembly",
+    "question": "You are given a realistic spatial scenario focused on 'Block Assembly'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Block Assembly, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Block Assembly",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 14,
+    "category": "Spatial",
+    "difficulty": "Hard",
+    "topic": "Net of Cube",
+    "question": "You are given a realistic spatial scenario focused on 'Net of Cube'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Net of Cube, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Net of Cube",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 15,
+    "category": "Spatial",
+    "difficulty": "Hard",
+    "topic": "Symmetry",
+    "question": "You are given a realistic spatial scenario focused on 'Symmetry'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Symmetry, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Symmetry",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 16,
+    "category": "Spatial",
+    "difficulty": "Hard",
+    "topic": "Top View",
+    "question": "You are given a realistic spatial scenario focused on 'Top View'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Top View, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Top View",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 17,
+    "category": "Spatial",
+    "difficulty": "Hard",
+    "topic": "Front View",
+    "question": "You are given a realistic spatial scenario focused on 'Front View'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Front View, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Front View",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 18,
+    "category": "Spatial",
+    "difficulty": "Hard",
+    "topic": "Side View",
+    "question": "You are given a realistic spatial scenario focused on 'Side View'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Side View, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Side View",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 19,
+    "category": "Spatial",
+    "difficulty": "Expert",
+    "topic": "Spatial Planning",
+    "question": "You are given a realistic spatial scenario focused on 'Spatial Planning'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Spatial Planning, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Spatial Planning",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 20,
+    "category": "Spatial",
+    "difficulty": "Expert",
+    "topic": "Navigation",
+    "question": "You are given a realistic spatial scenario focused on 'Navigation'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Navigation, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Navigation",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 21,
+    "category": "Spatial",
+    "difficulty": "Expert",
+    "topic": "Orientation",
+    "question": "You are given a realistic spatial scenario focused on 'Orientation'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Orientation, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Orientation",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 22,
+    "category": "Spatial",
+    "difficulty": "Expert",
+    "topic": "Transformations",
+    "question": "You are given a realistic spatial scenario focused on 'Transformations'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Transformations, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Transformations",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 23,
+    "category": "Spatial",
+    "difficulty": "Expert",
+    "topic": "Hidden Shapes",
+    "question": "You are given a realistic spatial scenario focused on 'Hidden Shapes'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Hidden Shapes, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Hidden Shapes",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 24,
+    "category": "Spatial",
+    "difficulty": "Expert",
+    "topic": "Rotation",
+    "question": "You are given a realistic spatial scenario focused on 'Rotation'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Rotation, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Rotation",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  },
+  {
+    "id": 25,
+    "category": "Spatial",
+    "difficulty": "Expert",
+    "topic": "Reflection",
+    "question": "You are given a realistic spatial scenario focused on 'Reflection'. Analyze the problem, explain your reasoning step by step, justify your design or algorithmic choices, discuss edge cases, and provide the most efficient solution.",
+    "reference_solution": "A strong answer should accurately explain Reflection, justify decisions, discuss trade-offs, consider edge cases, and provide a correct, efficient solution with clear reasoning.",
+    "skills": [
+      "Reflection",
+      "Reasoning",
+      "Problem Solving"
+    ],
+    "rubric": {
+      "logical_correctness": 5,
+      "completeness": 5,
+      "clarity": 5,
+      "efficiency": 5,
+      "edge_cases": 5
+    }
+  }
+]
